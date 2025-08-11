@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  padding-top: 100px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.backgroound {
+  width: 60%;
+  height: 100vh;
+  clip-path: polygon(0% 0%, 100% 0%, 0% 100%);
+  background-color: #272757;
+  position: absolute;
+  left: 0;
+}
+
+nav {
+  width: 100%;
+  height: 100px;
+  background-color: #272757;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  z-index: 1000;
+}
+
+.logo {
+  width: 100px;
+  height: 80%;
+  border-radius: 50%;
+}
+
+.fund {
+  color: #FDF9FF;
+  font-weight: 600;
+  font-size: 30px;
+}
+
+.foundy {
+  display: flex;
+  align-items: center;
+}
+
+.hero {
+  width: 500px;
+  height: 400px;
+  color: #1D88FB;
+  position: absolute;
+  left: 20px;
+  top: 150px;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 90px;
+  margin: 0px 30px;
+  text-align: left;
+}
+
+.card {
+  width: 300px;
+  height: 200px;
+  border: 1px solid #272757;
+  border-radius: 10px;
+  position: absolute;
+  left: 1100px;
+  top: 150px;
+  background: url(./Debate.png);
+  background-size: 100%;
+}
+.p{
+  color: #272757;
+  font-size: 20px;
+  position: absolute;
+  left: 1450px;
+  top: 152px;
+}
+i{
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  left: 1450px;
+  top: 305px;
+}
+.username1{
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  left: 1475px;
+  top: 305px;
+}
+
+.card1 {
+  width: 300px;
+  height: 200px;
+  border: 1px solid #272757;
+  border-radius: 10px;
+  position: absolute;
+  left: 1100px;
+  top: 400px;
+  background: url(./Camp.png);
+  background-position: center;
+  background-size: 100%;
+}
+.p1{
+  color: #272757;
+  font-size: 20px;
+  position: absolute;
+  left: 1450px;
+  top: 402px;
+}
+
+.card2 {
+  width: 300px;
+  height: 200px;
+  border: 1px solid #272757;
+  border-radius: 10px;
+  position: absolute;
+  left: 1100px;
+  top: 650px;
+  background: url(./Code.png);
+  background-size: 100%;
+}
+.p2{
+  color: #272757;
+  font-size: 20px;
+  position: absolute;
+  left: 1450px;
+  top: 652px;
+}
+/* Mobile first - default styles already set above */
+
+/* Tablet screens (portrait and landscape) */
+@media (min-width: 600px) and (max-width: 1024px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 0.5rem 1rem;
+    }
+    nav ul li {
+        margin: 0 0.5rem;
+    }
+}
+
+/* Large screens / Desktop */
+@media (min-width: 1025px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        padding: 0.75rem 2rem;
+    }
+    nav ul li {
+        margin: 0 1rem;
+        font-size: 1.1rem;
+    }
+}
